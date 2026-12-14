@@ -1,6 +1,6 @@
 # Agent instructions for the Convocation
 
-This repo holds skills and agents for maintainers and governance. It is one of the AgenticED guild repos.
+This repo holds skills and agents for maintainers and governance. It is one of the Agentic-ED guild repos.
 
 ## Layout
 
